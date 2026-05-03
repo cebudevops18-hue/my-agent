@@ -7,6 +7,6 @@
     "reset-auth": "thepopebot reset-auth"
   },
   "dependencies": {
-    "thepopebot": "1.2.76-beta.37"
+    "thepopebot": "^1.2.76-beta.38"
   }
 }
